@@ -85,6 +85,14 @@ See
 - [official doc](https://docs.github.com/en/actions/creating-actions/creating-a-javascript-action)
 - [a sample](https://github.com/GradedJestRisk/github-action-training)
 
+If you need access to complete git history, use:
+- [actions/checkout@v2](https://github.com/actions/checkout#usage)
+- with parameter `fetch-depth: 0`
+- and prefix with `origin` when referring to branches, eg. `git diff --name-only origin/main`
+
+See sample [here](https://github.com/larsks/so-example-hrdwdmrbl/blob/master/.github/workflows/example-for-hrdwdmrbl.yml)
+
+
 # Curated actions
 
 List:
